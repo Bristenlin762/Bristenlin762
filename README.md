@@ -4,6 +4,27 @@ I'm an architect transitioning into software engineering,
 currently studying computer science at the University of Pennsylvania.
 I'm interested in systems, computer graphics, and interactive tools.
 
+## Lulinux
+### Unix-like Operating System Simulator
+
+<a href="https://youtu.be/1M9qRM6xPZo">
+  <img src="https://github.com/Bristenlin762/Lulinux/raw/main/docs/scheduler.png" width="1000" alt="Watch the Lulinux demo on YouTube">
+</a>
+
+Lulinux runs a shell and multiple simulated processes on one Linux thread. In the demo, a pipeline writes 100,000 bytes to a virtual disk. After a restart, the shell reads them back.
+
+**[Watch Demo](https://youtu.be/1M9qRM6xPZo) |
+[Code & Project Details](https://github.com/Bristenlin762/Lulinux)**
+
+**Project highlights**
+- Compare three CPU-bound jobs under weighted round-robin scheduling.
+- Pause, resume and terminate jobs from the shell.
+- Explore nested directories and files stored in a persistent inode-based disk image.
+
+**Technologies:** C · Linux · ucontext · Make · GitHub Actions
+
+*Personal project developed with AI assistance.*
+
 ## SpeakEasy
 ### AI Voice Small-Talk Practice App
 
