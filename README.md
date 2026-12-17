@@ -7,7 +7,9 @@ I'm interested in systems, computer graphics, and interactive tools.
 ## Lulinux
 ### Unix-like Operating System Simulator
 
-**[View the one-page project overview (PDF)](https://github.com/Bristenlin762/Lulinux/blob/main/docs/Lulinux-Overview.pdf)**
+<a href="https://youtu.be/1M9qRM6xPZo">
+  <img src="https://github.com/Bristenlin762/Lulinux/raw/main/docs/lulinux-preview.gif" width="1000" alt="Watch the Lulinux demo on YouTube">
+</a>
 
 Lulinux runs a shell and multiple simulated processes on one Linux thread. In the demo, a pipeline writes 100,000 bytes to a virtual disk. After a restart, the shell reads them back.
 
